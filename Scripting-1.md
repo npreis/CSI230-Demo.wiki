@@ -1,0 +1,1 @@
+During this week, we created a git repo and uploaded [scripting1.sh](https://github.com/npreis/CSI230-Demo/blob/main/scripting1.sh) to it.
