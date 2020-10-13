@@ -1,1 +1,1 @@
-There are two iteration assignments: [hostlookup.sh](https://github.com/npreis/CSI230-Demo/blob/main/hostlookup.sh) and converter.sh
+There are two iteration assignments: [hostlookup.sh](https://github.com/npreis/CSI230-Demo/blob/main/hostlookup.sh) and [converter.sh](https://github.com/npreis/CSI230-Demo/blob/main/converter.sh)
