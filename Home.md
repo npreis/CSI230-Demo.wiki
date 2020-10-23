@@ -3,3 +3,4 @@ Welcome to the CSI230-Demo wiki!
 * [[Scripting 1]]
 * [[Color]]
 * [[Iteration]]
+* [[Project 2]]
